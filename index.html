@@ -3274,7 +3274,7 @@
         <p style="font-size:0.84rem; color:var(--slate); margin-bottom:12px;">실시간 학생 모니터링 대시보드를 열려면 교사용 PIN 번호를 입력하세요.</p>
         <input type="password" id="teacherPinInput" class="pin-input" inputmode="numeric" maxlength="12" placeholder="••••" aria-label="교사용 PIN 번호" />
         <p id="pinErrorMsg" style="font-size:0.78rem; font-weight:800; color:#dc2626; margin-top:8px; min-height:18px;"></p>
-        <p style="font-size:0.74rem; color:var(--muted); margin-top:4px;">💡 기본 PIN은 <strong>1234</strong>이며, 코드 상단 <code>TEACHER_PIN</code>을 변경하거나 <code>""</code>로 비워 잠금을 끌 수 있습니다.</p>
+        <p style="font-size:0.74rem; color:var(--muted); margin-top:4px;">🔒 선생님 전용 모니터링 공간입니다.</p>
       </div>
       <div class="modal-footer">
         <button type="button" class="btn-outline" onclick="closeModal('pinModal')">취소</button>
@@ -3394,7 +3394,7 @@
     };
 
     const DEFAULT_SESSION_ID = "2026-eco-1"; // 기본 수업 코드 (주소창 ?session=1학년3반 으로 자동 지정 가능)
-    const TEACHER_PIN = "1234";              // 교사 대시보드 잠금 PIN ("" 로 비우면 잠금 없이 바로 열림)
+    const TEACHER_PIN = "1365";              // 교사 대시보드 잠금 PIN ("" 로 비우면 잠금 없이 바로 열림)
 
     /* =========================================================================
        DATA: AUTHENTIC ECHO VILLAGE 5 CATEGORIES, 1-9 RESOURCES, 35 REAL CARDS
